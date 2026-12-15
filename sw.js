@@ -1,4 +1,4 @@
-const CACHE = 'netfall-58356cb63697';
+const CACHE = 'netfall-83c471e246f6';
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', './index.html', './manifest.webmanifest', './icon.svg'])));
   self.skipWaiting();
